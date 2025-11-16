@@ -1,0 +1,191 @@
+{% extends "inicio/base.html" %}
+{% load static %}
+
+{% block title %}Inicio{% endblock %}
+
+{% block content %}
+<div class="flex items-center">
+    <h2 class="text-3xl font-bold">Unkai</h2>
+
+
+<form class="w-96 roundede-xl ml-96">   
+    <label for="search" class="block mb-2.5 text-sm font-medium text-heading sr-only ">Find Books</label>
+    <div class="relative">
+        <div class="absolute inset-y-0 start-0 flex items-center ps-3 pointer-events-none">
+            
+        </div>
+        <input type="search" id="search" class="block w-full py-3 px-10 ps-9 bg-[#E6DBCD] rounded-4xl  text-heading text-sm rounded-base focus:ring-brand focus:border-brand shadow-xs placeholder:text-body" placeholder="Find books" required />
+    </div>
+</form>
+
+</div>
+<div class="flex justify-between w-full  my-8">
+    <div class="flex flex-col items-center">
+        <div class="w-20 h-20 ">
+            <img src="{% static 'img/option1.png' %}" alt="Imagen" class="w-full">
+        </div>
+        <p>Hola</p>
+        
+    </div>
+    <div class="flex flex-col items-center">
+        <div class="w-20 h-20 ">
+            <img src="{% static 'img/option2.png' %}" alt="Imagen" class="w-full">
+        </div>
+        <p>Hola</p>
+        
+    </div>
+    <div class="flex flex-col items-center">
+        <div class="w-20 h-20 ">
+            <img src="{% static 'img/option3.png' %}" alt="Imagen" class="w-full">
+        </div>
+        <p>Hola</p>
+        
+    </div>
+    <div class="flex flex-col items-center">
+        <div class="w-20 h-20 ">
+            <img src="{% static 'img/option4.png' %}" alt="Imagen" class="w-full">
+        </div>
+        <p>Hola</p>
+        
+    </div>
+    <div class="flex flex-col items-center">
+        <div class="w-20 h-20 ">
+            <img src="{% static 'img/option5.png' %}" alt="Imagen" class="w-full">
+        </div>
+        <p>Hola</p>
+        
+    </div>
+    <div class="flex flex-col items-center">
+        <div class="w-20 h-20 ">
+            <img src="{% static 'img/option6.png' %}" alt="Imagen" class="w-full">
+        </div>
+        <p>Hola</p>
+        
+    </div>
+    <div class="flex flex-col items-center">
+        <div class="w-20 h-20 ">
+            <img src="{% static 'img/option6.png' %}" alt="Imagen" class="w-full">
+        </div>
+        <p>Hola</p>
+        
+    </div>
+    <div class="flex flex-col items-center">
+        <div class="w-20 h-20 ">
+<img src="{% static 'img/option6.png' %}" alt="Imagen" class="w-full">
+        </div>
+        <p>Hola</p>
+        
+    </div>
+    <div class="flex flex-col items-center">
+        <div class="w-20 h-20 ">
+<img src="{% static 'img/option6.png' %}" alt="Imagen" class="w-full">
+        </div>
+        <p>Hola</p>
+        
+    </div>
+    
+</div>
+
+<h2 class="ml-48 text-3xl font-bold mb-3">Popular</h2>
+<div class="flex justify-between w-full px-64 ">
+    <div class="flex flex-col items-center">
+        <div class="">
+            <img src="{% static 'img/libro1.png' %}" id="openModal" alt="Imagen" class="w-full cursor-pointer">
+        </div>
+        <p class="text-lg mt-2">Hola</p>
+    </div>
+    <div class="flex flex-col items-center">
+        <div class="">
+            <img src="{% static 'img/libro2.png' %}" alt="Imagen" class="w-full">
+        </div>
+        <p class="text-lg mt-2">Hola</p>
+    </div>
+    <div class="flex flex-col items-center">
+        <div class="">
+            <img src="{% static 'img/libro3.png' %}" alt="Imagen" class="w-full">
+        </div>
+        <p class="text-lg mt-2">Hola</p>
+    </div>
+    <div class="flex flex-col items-center">
+        <div class="">
+            <img src="{% static 'img/libro4.png' %}" alt="Imagen" class="w-full">
+        </div>
+        <p class="text-lg mt-2">Hola</p>
+    </div>
+    
+</div>
+<div class="flex w-[1000px]  mt-10 rounded-4xl mx-auto bg-orange-200  px-10">
+    <div class="w-[500px] h-80 ">
+        <img src="{% static 'img/foto1.png' %}" alt="Imagen" class="w-full">
+    </div>
+    <div class="flex flex-col justify-center ml-4">
+        <div class="">
+
+            <p class="text-2xl font-bold mb-5">2025 year 50 most popular bestsellers </p>
+            <a class=" w-24 rounded-2xl py-1 px-4 text-white bg-orange-600" href="">view out</a>
+        </div>
+    </div>
+</div>
+
+
+
+<!-- Overlay + Modal -->
+<div 
+    id="modalContainer"
+    class="hidden fixed inset-0 bg-black/50 backdrop-blur-sm flex items-center justify-center"
+>
+    <!-- Modal -->
+    <div 
+        id="modalBox"
+        class="bg-white w-[1000px] flex p-6 rounded-xl shadow-xl opacity-0 scale-90 transition-all duration-300"
+    >
+        <div class="w-1/2">
+            <img src="{% static 'img/libro5.png' %}" alt="Imagen" class="w-[80%]">
+        </div>
+        <div class="w-1/2">
+            <h3 class="text-2xl font-bold mb-3">Una ciudad flotante</h3>
+            <p>Una ciudad flotante narra las aventuras a bordo del Great Eastern, un gigantesco barco transatlántico que en su época representaba el mayor avance de la ingeniería naval. La novela está escrita en forma de diario por un narrador anónimo que describe su viaje desde Europa hacia América.
+Durante la travesía, el barco se convierte en una auténtica “ciudad flotante”, con teatros, salones, restaurantes y todo tipo de personajes de distintas nacionalidades y clases sociales. Entre los pasajeros se desarrolla una trama principal centrada en una historia de amor y celos: la joven Helena Hodges está comprometida con el violento Harry Drake, pero su antiguo amor, Fabian Mac Elwin, también viaja en el barco.</p>
+                <div class="w-full flex items-end justify-end mt-10">
+                    <button class="bg-orange-500 px-5 py-2 rounded-2xl">Reservar</button>
+                </div>
+        </div>
+    </div>
+</div>
+
+<!-- JS -->
+<script>
+    const modal = document.getElementById("modalContainer");
+    const modalBox = document.getElementById("modalBox");
+    const openBtn = document.getElementById("openModal");
+    const closeBtns = document.querySelectorAll("#closeModal, #closeModal2");
+
+    // Abrir modal
+    openBtn.addEventListener("click", () => {
+        modal.classList.remove("hidden");
+        setTimeout(() => {
+            modalBox.classList.remove("opacity-0", "scale-90");
+        }, 10);
+    });
+
+    // Cerrar modal
+    closeBtns.forEach(btn =>
+        btn.addEventListener("click", () => {
+            modalBox.classList.add("opacity-0", "scale-90");
+            setTimeout(() => {
+                modal.classList.add("hidden");
+            }, 300);
+        })
+    );
+
+    // Cerrar si clicas fuera
+    modal.addEventListener("click", (e) => {
+        if (e.target === modal) {
+            modalBox.classList.add("opacity-0", "scale-90");
+            setTimeout(() => {
+                modal.classList.add("hidden");
+            }, 300);
+        }
+    });
+</script>
+{% endblock %}

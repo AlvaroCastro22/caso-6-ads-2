@@ -1,0 +1,75 @@
+{% extends "inicio/base.html" %}
+{% load static %}
+
+{% block title %}Inicio{% endblock %}
+
+{% block content %}
+
+<div class="flex items-center">
+    <h2 class="text-3xl font-bold">Unkai</h2>
+
+
+<form class="w-96 roundede-xl ml-96">   
+    <label for="search" class="block mb-2.5 text-sm font-medium text-heading sr-only ">Find Books</label>
+    <div class="relative">
+        <div class="absolute inset-y-0 start-0 flex items-center ps-3 pointer-events-none">
+            
+        </div>
+        <input type="search" id="search" class="block w-full py-3 px-10 ps-9 bg-[#E6DBCD] rounded-4xl  text-heading text-sm rounded-base focus:ring-brand focus:border-brand shadow-xs placeholder:text-body" placeholder="Find books" required />
+    </div>
+</form>
+
+</div>
+
+<h3 class="text-2xl ml-24 mb-10">Mis reservas</h3>
+
+<div class="bg-[#E6DBCD] w-[1100px] mx-auto flex px-20">
+    <div>
+        <img src="{% static 'img/libro1.png' %}" alt="Imagen" class="w-full">
+    </div>
+    <div class="flex grow justify-between">
+        <div class="flex flex-col justify-between pb-10 pt-2">
+            <h4 class="text-2xl font-bold">Harry Potter y la piedra Filosofal</h4>
+            <div class="flex gap-10">
+                <div>
+                    <p>Fecha desde</p>
+                    <p>10/04/2025</p>
+                </div>
+                <div>
+                    <p>Fecha salida</p>
+                    <p>10/05/2025</p>
+                </div>
+            </div>
+        </div>
+        <div class="flex flex-col justify-center gap-5">
+            <button class="px-5 py-2 bg-red-500 rounded-2xl text-xl font-medium text-white">Finalizado</button>
+            <button class="px-5 py-2 bg-gray-100 rounded-2xl text-xl font-medium">Cancelar</button>
+        </div>
+    </div>
+</div>
+<div class="bg-[#E6DBCD] w-[1100px] mx-auto flex px-20 mt-10">
+    <div>
+        <img src="{% static 'img/libro4.png' %}" alt="Imagen" class="w-full">
+    </div>
+    <div class="flex grow justify-between">
+        <div class="flex flex-col justify-between pb-10 pt-2">
+            <h4 class="text-2xl font-bold">Una ciudad flotante</h4>
+            <div class="flex gap-10">
+                <div>
+                    <p>Fecha desde</p>
+                    <p>10/04/2025</p>
+                </div>
+                <div>
+                    <p>Fecha salida</p>
+                    <p>10/05/2025</p>
+                </div>
+            </div>
+        </div>
+        <div class="flex flex-col justify-center gap-5">
+            <button class="px-5 py-2 bg-green-500 rounded-2xl text-xl font-medium">En progreso</button>
+            <button class="px-5 py-2 bg-gray-100 rounded-2xl text-xl font-medium">Cancelar</button>
+        </div>
+    </div>
+</div>
+{% endblock %}
+

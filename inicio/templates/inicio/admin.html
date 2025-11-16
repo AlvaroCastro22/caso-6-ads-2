@@ -1,0 +1,134 @@
+{% extends "inicio/base.html" %}
+{% load static %}
+
+{% block title %}Inicio{% endblock %}
+
+{% block content %}
+
+<h2 class="text-3xl font-bold mb-10">Panel de Administracion</h2>
+<form class="w-[1000px] rounded-xl mx-auto mb-10">   
+    <label for="search" class="block mb-2.5 text-sm font-medium text-heading sr-only ">Find Books</label>
+    <div class="relative">
+        <div class="absolute inset-y-0 start-0 flex items-center ps-3 pointer-events-none">
+            
+        </div>
+        <input type="search" id="search" class="block w-full py-3 px-10 ps-9 bg-[#E6DBCD] rounded-4xl  text-heading text-sm rounded-base focus:ring-brand focus:border-brand shadow-xs placeholder:text-body" placeholder="Find books" required />
+    </div>
+</form>
+<div class="relative overflow-x-auto bg-neutral-primary-soft shadow-xs rounded-base border border-default">
+    <table class="w-full text-sm text-left rtl:text-right text-body">
+        <thead class="bg-neutral-secondary-soft border-b border-default">
+            <tr>
+                <th scope="col" class="px-6 py-3 font-medium">
+                    Libro
+                </th>
+                <th scope="col" class="px-6 py-3 font-medium">
+                    Descripcion
+                </th>
+                <th scope="col" class="px-6 py-3 font-medium">
+                    Cantidad Total
+                </th>
+                <th scope="col" class="px-6 py-3 font-medium">
+                    Reservados
+                </th>
+                <th scope="col" class="px-6 py-3 font-medium">
+                    Action
+                </th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr class="odd:bg-neutral-primary even:bg-neutral-secondary-soft border-b border-default">
+                <th scope="row" class="px-6 py-4 font-medium text-heading whitespace-nowrap">
+                    Una ciudad flotante
+                </th>
+                <td class="px-6 py-4">
+                    Fantasia
+                </td>
+                <td class="px-6 py-4">
+                    10
+                </td>
+                <td class="px-6 py-4">
+                    4
+                </td>
+                <td class="px-6 py-4">
+                    <a href="#" class="font-medium text-fg-brand hover:underline">Edit</a>
+                </td>
+            </tr>
+            <tr class="odd:bg-neutral-primary even:bg-neutral-secondary-soft border-b border-default">
+    <th scope="row" class="px-6 py-4 font-medium text-heading whitespace-nowrap">
+        El nombre del viento
+    </th>
+    <td class="px-6 py-4">
+        Fantasía
+    </td>
+    <td class="px-6 py-4">
+        662
+    </td>
+    <td class="px-6 py-4">
+        5
+    </td>
+    <td class="px-6 py-4">
+        <a href="#" class="font-medium text-fg-brand hover:underline">Edit</a>
+    </td>
+</tr>
+
+<tr class="odd:bg-neutral-primary even:bg-neutral-secondary-soft border-b border-default">
+    <th scope="row" class="px-6 py-4 font-medium text-heading whitespace-nowrap">
+        Cien años de soledad
+    </th>
+    <td class="px-6 py-4">
+        Realismo mágico
+    </td>
+    <td class="px-6 py-4">
+        417
+    </td>
+    <td class="px-6 py-4">
+        5
+    </td>
+    <td class="px-6 py-4">
+        <a href="#" class="font-medium text-fg-brand hover:underline">Edit</a>
+    </td>
+</tr>
+
+<tr class="odd:bg-neutral-primary even:bg-neutral-secondary-soft border-b border-default">
+    <th scope="row" class="px-6 py-4 font-medium text-heading whitespace-nowrap">
+        El arte de la guerra
+    </th>
+    <td class="px-6 py-4">
+        Estrategia
+    </td>
+    <td class="px-6 py-4">
+        112
+    </td>
+    <td class="px-6 py-4">
+        4
+    </td>
+    <td class="px-6 py-4">
+        <a href="#" class="font-medium text-fg-brand hover:underline">Edit</a>
+    </td>
+</tr>
+
+<tr class="odd:bg-neutral-primary even:bg-neutral-secondary-soft border-b border-default">
+    <th scope="row" class="px-6 py-4 font-medium text-heading whitespace-nowrap">
+        El psicoanalista
+    </th>
+    <td class="px-6 py-4">
+        Thriller psicológico
+    </td>
+    <td class="px-6 py-4">
+        512
+    </td>
+    <td class="px-6 py-4">
+        4
+    </td>
+    <td class="px-6 py-4">
+        <a href="#" class="font-medium text-fg-brand hover:underline">Edit</a>
+    </td>
+</tr>
+
+           
+        </tbody>
+    </table>
+</div>
+
+{% endblock %}
